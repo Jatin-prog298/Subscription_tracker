@@ -1,0 +1,22 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Run Spring Boot Backend (Maven)",
+      "type": "shell",
+      "command": "mvn spring-boot:run",
+      "group": "build",
+      "problemMatcher": []
+    },
+    {
+      "label": "Run Frontend Web App (Vite)",
+      "type": "shell",
+      "command": "npm run dev",
+      "options": {
+        "cwd": "${workspaceFolder}/web-ui"
+      },
+      "isBackground": true,
+      "problemMatcher": []
+    }
+  ]
+}
